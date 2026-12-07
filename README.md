@@ -68,3 +68,7 @@ Blocks::find('hero');
 ## License
 
 MIT
+
+---
+
+Built and maintained by [Quick Brown Fox](https://quickbrownfox.io).
